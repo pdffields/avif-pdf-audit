@@ -1,0 +1,22 @@
+{
+  "name": "avif-pdf-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to inspect AVIF ISO BMFF containers (ftyp brand, ispe dimensions, pixel bomb bounds, EXIF/ICC metadata) before PDF compilation.",
+  "type": "module",
+  "bin": {
+    "avif-pdf-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "avif",
+    "pdf",
+    "isobmff",
+    "image-audit",
+    "pdffields",
+    "cli"
+  ],
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/avif-to-pdf"
+}
